@@ -1,5 +1,30 @@
 [
   {
+    "category": "In Brief",
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+  },
+  {
+    "category": "AI",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+    "category": "In Brief",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+    "category": "Apps",
+    "title": "This new sports app is designed specifically for women’s sports",
+    "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
+  },
+  {
+    "category": "AI",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  },
+  {
     "category": "Gadgets",
     "title": "The tech products we enthusiastically recommend this holiday season",
     "url": "https://techcrunch.com/2026/11/27/the-tech-products-we-enthusiastically-recommend-this-holiday-season/"
@@ -73,30 +98,5 @@
     "category": "AI",
     "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
     "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
-  },
-  {
-    "category": "Security",
-    "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-    "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
-  },
-  {
-    "category": "AI",
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
-  },
-  {
-    "category": "Security",
-    "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-    "url": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/"
-  },
-  {
-    "category": "Privacy",
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-  },
-  {
-    "category": "Apps",
-    "title": "X’s latest update for creators focuses on vertical video",
-    "url": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/"
   }
 ]
