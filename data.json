@@ -1,8 +1,58 @@
 [
   {
+    "category": "Space",
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+  },
+  {
+    "category": "AI",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+  },
+  {
+    "category": "AI",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+  },
+  {
     "category": "In Brief",
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+    "title": "Is the newsletter business slowing down?",
+    "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/"
+  },
+  {
+    "category": "Government & Policy",
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Trump-backed crypto token takes another dive",
+    "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
+  },
+  {
+    "category": "Hardware",
+    "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+    "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
+  },
+  {
+    "category": "Transportation",
+    "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+    "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/"
+  },
+  {
+    "category": "Transportation",
+    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+    "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+  },
+  {
+    "category": "AI",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+  },
+  {
+    "category": "Gadgets",
+    "title": "The best gadgets to gift the readers in your life this holiday season",
+    "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
   },
   {
     "category": "AI",
@@ -48,55 +98,5 @@
     "category": "Hardware",
     "title": "A month with the iPhone Duo has changed how I use my phone",
     "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
-  },
-  {
-    "category": "Hardware",
-    "title": "6 kitchen gadgets that make adulting feel easier",
-    "url": "https://techcrunch.com/2026/11/26/6-kitchen-gadgets-that-make-adulting-feel-easier/"
-  },
-  {
-    "category": "Gaming",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-  },
-  {
-    "category": "Hardware",
-    "title": "Govee’s smart nugget ice maker makes every iced drink feel like a luxury",
-    "url": "https://techcrunch.com/2026/11/26/govees-smart-nugget-ice-maker-makes-every-iced-drink-feel-like-a-luxury/"
-  },
-  {
-    "category": "Hardware",
-    "title": "This thin under-pillow speaker helped me fall asleep without earbuds",
-    "url": "https://techcrunch.com/2026/11/25/this-thin-under-pillow-speaker-helped-me-fall-asleep-without-earbuds/"
-  },
-  {
-    "category": "In Brief",
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-  },
-  {
-    "category": "Space",
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/"
-  },
-  {
-    "category": "AI",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-  },
-  {
-    "category": "AI",
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
-  },
-  {
-    "category": "Transportation",
-    "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-    "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/"
-  },
-  {
-    "category": "AI",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
   }
 ]
