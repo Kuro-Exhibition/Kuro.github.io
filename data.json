@@ -1,5 +1,55 @@
 [
   {
+    "category": "Startups",
+    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+  },
+  {
+    "category": "In Brief",
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+  },
+  {
+    "category": "AI",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  },
+  {
+    "category": "AI",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+  },
+  {
+    "category": "Government & Policy",
+    "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+    "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+  },
+  {
+    "category": "AI",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+    "category": "Security",
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+  },
+  {
+    "category": "Transportation",
+    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+  },
+  {
     "category": "AI",
     "title": "The most important indicator in AI hasn’t turned red yet",
     "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
@@ -48,55 +98,5 @@
     "category": "Startups",
     "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
     "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
-  },
-  {
-    "category": "AI",
-    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-    "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
-  },
-  {
-    "category": "Apps",
-    "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-    "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
-  },
-  {
-    "category": "Apps",
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-  },
-  {
-    "category": "AI",
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-  },
-  {
-    "category": "Transportation",
-    "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-    "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/"
-  },
-  {
-    "category": "Apps",
-    "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
-    "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/"
-  },
-  {
-    "category": "Climate",
-    "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one",
-    "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/"
-  },
-  {
-    "category": "Climate",
-    "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-    "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"
-  },
-  {
-    "category": "Fintech",
-    "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-    "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/"
-  },
-  {
-    "category": "In Brief",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   }
 ]
