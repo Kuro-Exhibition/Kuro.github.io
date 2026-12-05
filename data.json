@@ -1,5 +1,60 @@
 [
   {
+    "category": "AI",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+  },
+  {
+    "category": "AI",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+    "category": "Apps",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+  },
+  {
+    "category": "In Brief",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+  },
+  {
+    "category": "AI",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+    "category": "Government & Policy",
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+  },
+  {
+    "category": "Startups",
+    "title": "VC’s gender gap is closing (but not fast enough) with Paige Hendrix Buckner",
+    "url": "https://techcrunch.com/video/vcs-gender-gap-is-closing-but-not-fast-enough-with-paige-hendrix-buckner/"
+  },
+  {
+    "category": "AI",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
+  },
+  {
+    "category": "Apps",
+    "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+    "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
+  },
+  {
+    "category": "Climate",
+    "title": "Data centers and startups face big changes with new permitting bill",
+    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+  },
+  {
+    "category": "AI",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+  },
+  {
     "category": "Startups",
     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
     "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
@@ -43,60 +98,5 @@
     "category": "Transportation",
     "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
     "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
-  },
-  {
-    "category": "In Brief",
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
-  },
-  {
-    "category": "AI",
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-  },
-  {
-    "category": "AI",
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-  },
-  {
-    "category": "In Brief",
-    "title": "YouTube TV’s base plan price is increasing by $7",
-    "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
-  },
-  {
-    "category": "In Brief",
-    "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-    "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/"
-  },
-  {
-    "category": "Apps",
-    "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-    "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
-  },
-  {
-    "category": "Media & Entertainment",
-    "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-    "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"
-  },
-  {
-    "category": "AI",
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
-  },
-  {
-    "category": "Gaming",
-    "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-    "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/"
-  },
-  {
-    "category": "In Brief",
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-  },
-  {
-    "category": "Startups",
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
   }
 ]
