@@ -1,5 +1,35 @@
 [
   {
+    "category": "AI",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+    "category": "In Brief",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+    "category": "Transportation",
+    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+    "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+  },
+  {
+    "category": "AI",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+  },
+  {
+    "category": "Media & Entertainment",
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+  },
+  {
     "category": "Security",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
@@ -68,35 +98,5 @@
     "category": "AI",
     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
-  },
-  {
-    "category": "Apps",
-    "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-    "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/"
-  },
-  {
-    "category": "Climate",
-    "title": "Data centers and startups face big changes with new permitting bill",
-    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
-  },
-  {
-    "category": "AI",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-  },
-  {
-    "category": "Startups",
-    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
-  },
-  {
-    "category": "In Brief",
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
-  },
-  {
-    "category": "AI",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
   }
 ]
