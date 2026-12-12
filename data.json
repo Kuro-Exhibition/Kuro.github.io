@@ -1,6 +1,41 @@
 [
   {
     "category": "AI",
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+  },
+  {
+    "category": "Climate",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+  },
+  {
+    "category": "Government & Policy",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"
+  },
+  {
+    "category": "Climate",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+  },
+  {
+    "category": "AI",
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
   },
@@ -21,8 +56,8 @@
   },
   {
     "category": "StrictlyVC Mountain View 2027",
-    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"
+    "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+    "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"
   },
   {
     "category": "Startups",
@@ -63,40 +98,5 @@
     "category": "AI",
     "title": "Gemini in Chrome can now automatically apply saved AI skills",
     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-  },
-  {
-    "category": "Commerce",
-    "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-    "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/"
-  },
-  {
-    "category": "In Brief",
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-  },
-  {
-    "category": "Apps",
-    "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-    "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
-  },
-  {
-    "category": "AI",
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
-  },
-  {
-    "category": "Startups",
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
-  },
-  {
-    "category": "AI",
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-  },
-  {
-    "category": "Transportation",
-    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-    "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
   }
 ]
