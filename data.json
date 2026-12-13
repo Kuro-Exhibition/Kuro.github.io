@@ -1,5 +1,45 @@
 [
   {
+    "category": "In Brief",
+    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+  },
+  {
+    "category": "AI",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+  },
+  {
+    "category": "Media & Entertainment",
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+  },
+  {
+    "category": "Transportation",
+    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/"
+  },
+  {
+    "category": "AI",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+    "category": "In Brief",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+    "category": "Apps",
+    "title": "The best apps for tracking your reading and discovering new books",
+    "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/"
+  },
+  {
+    "category": "Hardware",
+    "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+    "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"
+  },
+  {
     "category": "AI",
     "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
@@ -58,45 +98,5 @@
     "category": "StrictlyVC Mountain View 2027",
     "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
     "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"
-  },
-  {
-    "category": "Startups",
-    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
-  },
-  {
-    "category": "Commerce",
-    "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-    "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
-  },
-  {
-    "category": "AI",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-  },
-  {
-    "category": "AI",
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-  },
-  {
-    "category": "In Brief",
-    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
-  },
-  {
-    "category": "Security",
-    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
-  },
-  {
-    "category": "Security",
-    "title": "Allstate’s website is down again, while agents complain of continued outages",
-    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/"
-  },
-  {
-    "category": "AI",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
   }
 ]
