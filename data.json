@@ -1,6 +1,36 @@
 [
   {
     "category": "In Brief",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+  },
+  {
+    "category": "In Brief",
+    "title": "US Senate passes new chip export controls",
+    "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+  },
+  {
+    "category": "Hardware",
+    "title": "The underrated pleasures of an internet radio",
+    "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
+  },
+  {
+    "category": "AI",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+  },
+  {
+    "category": "Transportation",
+    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
+  },
+  {
+    "category": "AI",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+  },
+  {
+    "category": "In Brief",
     "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
     "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
   },
@@ -68,35 +98,5 @@
     "category": "In Brief",
     "title": "OpenAI adds live video chat to ChatGPT",
     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-  },
-  {
-    "category": "AI",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-  },
-  {
-    "category": "AI",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
-  },
-  {
-    "category": "Transportation",
-    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-    "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/"
-  },
-  {
-    "category": "AI",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-  },
-  {
-    "category": "Transportation",
-    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-    "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
-  },
-  {
-    "category": "AI",
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
   }
 ]
