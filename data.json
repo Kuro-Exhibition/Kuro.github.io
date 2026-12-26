@@ -1,5 +1,15 @@
 [
   {
+    "category": "Fundraising",
+    "title": "A look back at the European unicorns of 2026",
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+  },
+  {
+    "category": "AI",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
     "category": "AI",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
@@ -88,15 +98,5 @@
     "category": "Social",
     "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
     "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
-  },
-  {
-    "category": "Social",
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-  },
-  {
-    "category": "AI",
-    "title": "Are we in the middle of the next crypto war?",
-    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
   }
 ]
