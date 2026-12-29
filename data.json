@@ -1,5 +1,50 @@
 [
   {
+    "category": "AI",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+  },
+  {
+    "category": "AI",
+    "title": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+  },
+  {
+    "category": "AI",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+    "category": "Gadgets",
+    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
+  },
+  {
+    "category": "Apps",
+    "title": "How Hinge is courting an AI-wary Gen Z",
+    "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+  },
+  {
+    "category": "Startups",
+    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+    "category": "Startups",
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+    "category": "Climate",
+    "title": "Energy storage had a big 2026. Its future looks even brighter.",
+    "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+  },
+  {
     "category": "In Brief",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
@@ -53,50 +98,5 @@
     "category": "AI",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
-  },
-  {
-    "category": "Startups",
-    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-    "category": "Startups",
-    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-    "category": "Fundraising",
-    "title": "A look back at the European unicorns of 2026",
-    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
-  },
-  {
-    "category": "AI",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-  },
-  {
-    "category": "AI",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-    "category": "Gadgets",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
-  },
-  {
-    "category": "AI",
-    "title": "Why tech made us feel insane this year",
-    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-  },
-  {
-    "category": "Gaming",
-    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
-  },
-  {
-    "category": "Apps",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   }
 ]
