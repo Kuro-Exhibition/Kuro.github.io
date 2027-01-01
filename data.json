@@ -1,5 +1,40 @@
 [
   {
+    "category": "Government & Policy",
+    "title": "The government squeezes in one more startup stake before 2027",
+    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+  },
+  {
+    "category": "AI",
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+  },
+  {
+    "category": "AI",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+  },
+  {
+    "category": "In Brief",
+    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
+  },
+  {
+    "category": "Hardware",
+    "title": "New year, new sous-chef: 8 smart kitchen gadgets that can make adulting feel easier",
+    "url": "https://techcrunch.com/2026/12/31/6-kitchen-gadgets-that-make-adulting-feel-easier/"
+  },
+  {
+    "category": "Climate",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"
+  },
+  {
+    "category": "Startups",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/"
+  },
+  {
     "category": "Fintech",
     "title": "Is Kalshi stacked against the little guy?",
     "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
@@ -63,40 +98,5 @@
     "category": "Startups",
     "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
     "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-    "category": "AI",
-    "title": "AI will get cheaper to use, and pricier to build, in 2027",
-    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-  },
-  {
-    "category": "Startups",
-    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-    "category": "AI",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
-  },
-  {
-    "category": "AI",
-    "title": "Can a word-guessing game keep AI under control?",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-  },
-  {
-    "category": "In Brief",
-    "title": "Megaspeed now faces criminal charges in Singapore",
-    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
-  },
-  {
-    "category": "AI",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-  },
-  {
-    "category": "Gadgets",
-    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-    "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"
   }
 ]
